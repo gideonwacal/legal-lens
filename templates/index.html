@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Legal Lens</title>
+</head>
+<body>
+
+    <h1>Legal Lens</h1>
+
+    <h3>Upload Judgment PDF</h3>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="pdf" required>
+        <button type="submit">Summarize</button>
+    </form>
+
+    <hr>
+
+    <h2>Summary</h2>
+
+    <pre>{{ summary }}</pre>
+
+</body>
+</html>
